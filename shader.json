@@ -2,8 +2,8 @@
   "ver": "0.1",
   "info": {
     "id": "",
-    "name": "",
-    "description": "",
+    "name": "Laser Wave",
+    "description": "This shader shows two different colours",
     "tags": []
   },
   "renderpass": [
